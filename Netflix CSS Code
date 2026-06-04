@@ -1,0 +1,351 @@
+@import url('https://fonts.googleapis.com/css2?family=Alex+Brush&family=Bebas+Neue&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family: sans-serif;
+    /* font-family: "Bebas", cursive; */
+    /* font-weight: 400;
+    font-style: normal; */
+}
+body{
+    background-color: #000;
+}
+section{
+    padding: 1% 10%;
+    max-height: 100vh;
+}
+#container-header{
+    height: 100vh;
+    padding-right: 40px;
+    padding-left: 40px;
+    background: linear-gradient(rgba(0, 1, 5, 0.7), rgba(0, 0, 2, 0.7)), url("./netflix\ background\ image.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo img{
+    height:100px;
+    width: 150px;
+}
+nav{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.language{
+    display: flex;
+    align-items: center;
+}
+#lang{
+    padding: 10px 40px;
+    background: transparent;
+    color: #fff;
+    font-weight: 550;
+    font-size: 18px;
+    font-family: sans-serif;
+    position: relative;
+    border-radius: 5px;
+}
+#sign-in{
+    padding: 10px 20px;
+    background: #e50914;
+    color: #fff;
+    font-weight: 550;
+    font-size: 18px;
+    font-family: sans-serif;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.fa-solid.fa-language{
+    position: absolute;
+    color: #fff;
+    font-size: 25px;
+    background: transparent;
+    margin-left: 6px;
+}
+#lang:focus{
+    outline: 2px solid #fff;
+}
+option {
+    color: #000;
+}
+.content{
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    text-align: center;
+}
+.content-headings{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 50px;
+}
+.content-headings h4{
+    font-size: 30px;
+    margin:25px 0;
+}
+.form{
+    margin: 20px 0;
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    position: relative;
+}
+input{
+    background: transparent;
+    height: 60px;
+    width: 500px;
+    padding:10px;
+    background: linear-gradient(rgba(73, 73, 73, 0.7), rgba(73, 73, 73, 0.7));
+    font-size: 18px;
+    color: #fff;
+    border-radius: 4px;
+}
+#get-started{
+    padding: 15px 40px;
+    font-size: 25px;
+    color: #fff;
+    background-color: #e50914;
+    border: none;
+    outline: none;
+    border-radius:4px;
+    cursor: pointer;
+    font-weight: 750;
+}
+#get-started:hover{
+    background-color: #d80404;
+}
+.form p{
+    font-weight: 530;
+}
+label{
+    position: absolute;
+    top: 45px;
+    left: 10px;
+    transition: 0.5s;
+    display: none;
+    z-index: 1000;
+    padding: 0 5px;
+    font-size: 12px;
+    color:#808080;
+}
+input:focus + label{
+    display: block;
+}
+/Curve/
+.curve {
+    position: absolute;
+    top: 665px;
+    width: 100%;
+    height: 120px;
+    background: linear-gradient(to bottom, #d80404, #000);
+    clip-path: ellipse(70% 70% at 50% 140%);
+}
+/Trending Now/
+#trending-container{
+    margin: 150px auto 100px;
+}
+.trending-heading{
+    color: #fff;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+.trending-card{
+    display: flex;
+    align-items: center;
+    color: #fff;
+    justify-content: space-evenly;
+}
+.card{
+    position: relative;
+    cursor: pointer;
+    transition: 0.5s;
+}
+.card:hover{
+    transform: scale(1.1);
+    transition: 0.5s;
+}
+.card-img img{
+    height: 320px;
+    width: 220px;
+    border-radius: 15px;
+}
+.card-num {
+    position: absolute;
+    font-size: 100px;
+    bottom: 0;
+    left: -20px;
+    color: #000;
+    font-weight: bold;
+    text-shadow: -2px -2px 0 #fff,  
+                  2px -2px 0 #fff,  
+                 -2px  2px 0 #fff,  
+                  2px  2px 0 #fff;
+}
+.reason-container{
+    margin: 150px auto 100px;
+}
+.reason-content{
+    color:#fff;
+}
+.reason-heading{
+    color: #fff;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+.reason-cards{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.reason-card{
+    height: 280px;
+    width: 320px;
+    background-color: #272727;
+    padding: 20px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+.card-heading{
+    font-size: 25px;
+}
+.card-content{
+    font-size: 19px;
+    color: #9b9b9b;
+    font-weight: 550
+}
+.card-img, .reason-card-img{
+    text-align: right;
+}
+.card-img .fa-desktop, .card-img .fa-arrow-down, .card-img .fa-face-smile{
+    font-size: 35px;
+    color: #630756;
+}
+.reason-card-img .fa-arrow-down{
+    background-color: #8d237f;
+    border-radius: 50%;
+    padding: 15px;
+    font-size: 15px;
+}
+.reason-card-img img{
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    padding: 10px;
+    background-color: #8d237f;
+}
+
+/Questions/
+#Questions{
+    height: 100vh;
+    color: #fff;
+}
+.Questions-content{
+    display: flex;flex-direction: column;
+    justify-content: center;
+    width: 80%;
+    margin: auto;
+}
+.Questions-heading h3{
+    font-size: 40px;
+}
+.Questions-card{
+    width: 100%;
+    background-color:#272727;
+    margin: 20px 0px;
+    padding: 30px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+.quesiton-card-content{
+    display: none;
+}
+.card-symbol{
+    font-size: 25px;
+}
+.Questions-card:hover{
+    background-color: #3f3f3f;
+}
+
+/Footer/
+.footer-container{
+    color:#454545;
+    height: 100vh;
+}
+.footer-content{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.footer-heading{
+    color: #fff;
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+.footer-links{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.quick-links{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.quick-links a{
+    font-size: 18px;
+    color: #9d9c9c;
+    font-weight: 550;
+    text-decoration: underline;
+}
+.quick-link, .help-links, .Account-links, .Media-links{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.footer-question{
+    font-size: 18px;
+    font-weight: 550;
+    color: #9d9c9c;
+    margin-bottom: 40px;
+}
+.footer-question a{
+    color: #9d9c9c;
+    text-decoration: underline;
+}
+#lang:focus{
+    outline: 2px solid #fff;
+}
+option {
+    color: #000;
+}
+.made-india{
+    margin-bottom: 100px;
+}
