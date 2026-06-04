@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="./netflix.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Bebas+Neue&display=swap" rel="stylesheet">
+</head>
+<body>
+    <section id="container-header">
+        <header>
+            <div class="logo">
+                <img src="./netflix_PNG6.png" alt="logo.png">
+            </div>
+            <nav>
+                <div class="language">
+                    <i class="fa-solid fa-language"></i>
+                    <select name="language" id="lang">
+                        <option value="English">English</option>
+                        <option value="Tamil">Tamil</option>
+                        <option value="Telugu">Telugu</option>
+                    </select>
+                </div>
+                <div class="sign">
+                    <button id="sign-in">Sign In</button>
+                </div>
+            </nav>
+        </header>
+        <div class="content">
+            <div class="content-headings">
+                <h1>Unlimited movies, TV</h1>
+                <h2>shows and more</h2>
+                <h4>Starts at $149. Cancel ar any time.</h4>
+            </div>
+            <div class="form">
+                <p>Ready to watch? Enter your email to create or restart your membership</p>
+                <form>
+                    <input type="email" name="email" id="email" placeholder="Email Address" required>
+                    <label for="email">Email Address</label>
+                    <button id="get-started">Get Started </button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <div class="curve-container">
+        <div class="curve"></div>
+    </div>
+    <section id="trending-container">
+        <div class="trending-content">
+            <div class="trending-heading">
+                <h3>Trending Now</h3>
+            </div>
+            <div class="trending-card">
+                <div class="card">
+                    <div class="card-num">1</div>
+                    <div class="card-img">
+                        <img src="./leo image.png" alt="leo.jpg">
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-num">2</div>
+                    <div class="card-img">
+                        <img src="./ajith image.jpg" alt="vidamuyarchi.jpg">
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-num">3</div>
+                    <div class="card-img">
+                        <img src="./pushpa iamge.jpg" alt="pushpa2.jpg">
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-num">4</div>
+                    <div class="card-img">
+                        <img src="./squid game image.jpg" alt="SquidGame.jpg">
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-num">5</div>
+                    <div class="card-img">
+                        <img src="./thandel image.avif" alt="Thandel.jpg">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="reason-container">
+        <div class="reason-content">
+            <div class="reason-heading">
+                <h3>More reasons to join</h3>
+            </div>
+            <div class="reason-cards">
+                <div class="reason-card">
+                    <div class="card-heading">
+                        <h4>Enjoy on your TV</h4>
+                    </div>
+                    <div class="card-content">
+                        <p>Watch on Smart TVs, Playstation, Xbox, Chromecast, Apple TV, Blu-ray players and more.</p>
+                    </div>
+                    <div class="card-img"><i class="fa-solid fa-desktop"></i></div>
+                </div>
+                <div class="reason-card">
+                    <div class="card-heading">
+                        <h4>Download your shows to watch offline</h4>
+                    </div>
+                    <div class="card-content">
+                        <p>Save your favourites easily and always have something to watch.</p>
+                    </div>
+                    <div class="card-img"><i class="fa-solid fa-arrow-down"></i> </div>
+                </div>
+                <div class="reason-card">
+                    <div class="card-heading">
+                        <h4>Watch everywhere</h4>
+                    </div>
+                    <div class="card-content">
+                        <p>Stream unlimited movies and TV shows on your phone, tablet, laptop and TV.</p>
+                    </div>
+                    <div class="reason-card-img"><img src="https://img.icons8.com/ios-glyphs/50/telescope.png" alt="telescope"/></div>
+                </div>
+                <div class="reason-card">
+                    <div class="card-heading">
+                        <h4>Create profiles for kids</h4>
+                    </div>
+                    <div class="card-content">
+                        <p>Send kids on adventures with their favourite characters in a space made just for them — free with your membership.</p>
+                    </div>
+                    <div class="card-img"><i class="fa-solid fa-face-smile"></i></div>
+                </div>
+            </div>
+    </section>
+
+    <!--Questions-->
+    <section id="Questions">
+        <div class="Questions-content">
+            <div class="Questions-heading">
+                <h3>Frequently Asked Questions</h3>
+            </div>
+            <div class="Questions-cards">
+                <div class="Questions-card">
+                    <div class="card-heading">
+                        <h4>What is Netflix?</h4>
+                    </div>
+                    <div class="quesiton-card-content">
+                        <p>Netflix is a streaming service that offers a wide variety of award-winning TV shows, movies, anime, documentaries and more – on thousands of internet-connected devices.</p>
+                    </div>
+                    <div class="card-symbol">
+                        <i class="fa-solid fa-plus"></i>
+                    </div>
+                </div>
+                <div class="Questions-card">
+                    <div class="card-heading">
+                        <h4>How much does Netflix cost?</h4>
+                    </div>
+                    <div class="quesiton-card-content">
+                        <p>Watch Netflix on your smartphone, tablet, Smart TV, laptop, or streaming device, all for one fixed monthly fee. Plans range from ₹199 to ₹799 a month. No extra costs, no contracts.</p>
+                    </div>
+                    <div class="card-symbol">
+                        <i class="fa-solid fa-plus"></i>
+                    </div>
+                </div>
+                <div class="Questions-card">
+                    <div class="card-heading">
+                        <h4>Where can I watch?</h4>
+                    </div>
+                    <div class="quesiton-card-content">
+                        <p>Watch anywhere, anytime, on an unlimited number of devices. Sign in with your Netflix account to watch instantly on the web at netflix.com from your personal computer or on any internet-connected device that offers the Netflix app, including smart TVs, smartphones, tablets, streaming media players and game consoles.</p>
+                    </div>
+                    <div class="card-symbol">
+                        <i class="fa-solid fa-plus"></i>
+                    </div>
+                </div>
+                <div class="Questions-card">
+                    <div class="card-heading">
+                        <h4>How do I cancel?</h4>
+                    </div>
+                    <div class="quesiton-card-content">
+                        <p>Netflix is flexible. There are no pesky contracts and no commitments. You can easily cancel your account online in two clicks. There are no cancellation fees – start or stop your account anytime.</p>
+                    </div>
+                    <div class="card-symbol">
+                        <i class="fa-solid fa-plus"></i>
+                    </div>
+                </div>
+                <div class="Questions-card">
+                    <div class="card-heading">
+                        <h4>What can I watch on Netflix?</h4>
+                    </div>
+                    <div class="quesiton-card-content">
+                        <p>Netflix has an extensive library of feature films, documentaries, TV shows, anime, award-winning Netflix originals, and more. Watch as much as you want, anytime you want.</p>
+                    </div>
+                    <div class="card-symbol">
+                        <i class="fa-solid fa-plus"></i>
+                    </div>
+                </div>
+                <div class="Questions-card">
+                    <div class="card-heading">
+                        <h4>Is Netflix good for kids?</h4>
+                    </div>
+                    <div class="quesiton-card-content">
+                        <p>Netflix has an extensive library of feature films, documentaries, TV shows, anime, award-winning Netflix originals, and more. Watch as much as you want, anytime you want.</p>
+                    </div>
+                    <div class="card-symbol">
+                        <i class="fa-solid fa-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Footer-->
+    <section id="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-heading">
+                    <h3>Ready to watch? Enter your email to create or restart your membership</h3>
+                    <div class="footer-form">
+                        <form>
+                            <input type="email" name="email" id="email" placeholder="Email Address" required>
+                            <label for="email">Email Address</label>
+                            <button id="get-started">Get Started </button>
+                        </form>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-question">
+                        <p>Questions? Call <a href="#">000-800-919-1743</a></p>
+                    </div>
+                    <div class="quick-links">
+                        <div class="quick-link">
+                            <a href="#">FAQ</a>
+                            <a href="#">Investor Relations</a>
+                            <a href="#">Privacy</a>
+                            <a href="#">Speed Test</a>
+                        </div>
+                        <div class="help-links">
+                            <a href="#">Help Center</a>
+                            <a href="#">Jobs</a>
+                            <a href="#">Cookie Prefences</a>
+                            <a href="#">Legal Notices</a>
+                        </div>
+                        <div class="Account-links">
+                            <a href="#">Account</a>
+                            <a href="#">Ways to Watch</a>
+                            <a href="#">Corporate Information</a>
+                            <a href="#">Only on Netflix</a>
+                        </div>
+                        <div class="Media-links">
+                            <a href="#">Terms of Use</a>
+                            <a href="#">Contact us</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-language">
+                    <i class="fa-solid fa-language"></i>
+                    <select name="language" id="lang">
+                        <option value="English">English</option>
+                        <option value="Tamil">Tamil</option>
+                        <option value="Telugu">Telugu</option>
+                    </select>
+                </div>
+                <div class="made-india">
+                    <p>Netflix India</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
